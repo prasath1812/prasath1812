@@ -3,7 +3,12 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ ## 👨‍💻 About
+
+- 🎯 Aspiring **Software Engineer (SDE-1)**, focused on backend development with Java and Spring Boot
+- 🔨 Currently building an **Endpoint Intelligence Platform**: a Windows agent, network scanning, and a Spring Boot backend on Oracle
+- 📚 Sharpening DSA, system design, and design patterns
+- 🎓 MCA (2023), Gurunanak College</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
