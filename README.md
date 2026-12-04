@@ -1,13 +1,17 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm prasath</h1> <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-📌 About Me
-🎯 Java Backend Developer targeting SDE-1 / Java Developer roles
-🔨 Building AssetLens, an endpoint intelligence platform: a Java 21 Spring Boot backend with PostgreSQL and a Windows agent
-💻 Strong in Java, Spring Boot, REST APIs, JDBC, Oracle SQL and PostgreSQL
-🧠 Sharpening DSA, system design, SOLID and design patterns
-🎓 MCA (2023), Guru Nanak College · 📜 Java Backend Certification, Besant Technologies (2025)
-🚀 Projects
-AssetLens: Endpoint Intelligence Platform · Java 21 Spring Boot REST APIs PostgreSQL OSHI Spring Boot backend to register devices, store endpoint inventory and manage discovery records, plus a Java Windows agent that collects hardware, OS, network and software data. Silent install and upgrade workflows tested on 10 endpoints.
-Bank Account CLI Simulator · Java OOP SOLID Maven JUnit 5 Console banking app with onboarding, multiple account types, transfers and transaction history. Layered architecture (service, repository, factory), custom exceptions, BigDecimal money handling and JUnit 5 tests.
+
+📌 **About Me**
+
+👋 Hey, I'm Prasath! A developer who enjoys learning, building things and solving problems.
+
+☕ Exploring Java, Spring Boot and Backend Development.
+
+🚀 Currently building projects and learning something new every day.
+
+🧩 Interested in problem-solving, system design and how things work behind the scenes.
+
+🏏 Beyond coding, I love playing cricket.
+
 📊 GitHub Stats & Trophies
 <p align="center"> <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prasath1812"><img src="https://www.gitskins.com/api/section/stats?username=prasath1812&theme=github-dark&mode=dark" alt="prasath1812's GitHub Stats" width="49%" /></a> <img src="https://streak-stats.demolab.com/?user=prasath1812&theme=nightowl&hide_border=true&cache_seconds=86400" alt="prasath1812's GitHub Streak" width="49%" /> </p> <p align="center"> <img src="https://www.gitskins.com/api/section/stack?username=prasath1812&theme=github-dark&mode=dark" alt="Top Languages" /> </p> <p align="center"> <img src="https://www.gitskins.com/api/section/stats?username=prasath1812&theme=github-dark&mode=dark" alt="prasath's GitHub Trophies" /> </p> <p align="center"> <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=prasath1812&theme=github-dark&mode=dark" alt="prasath1812's Activity Graph" /> </p>
 🛠️ Languages & Tools
